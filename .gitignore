@@ -1,0 +1,23 @@
+# Build folders
+[Bb]in/
+[Oo]bj/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Database files
+*.db
+*.ldf
+*.mdf
+*.localdb
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
